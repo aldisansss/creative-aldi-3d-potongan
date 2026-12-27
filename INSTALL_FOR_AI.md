@@ -8,8 +8,25 @@ Tentukan dulu tempatnya: di **chat Claude web/aplikasi**, atau di **Claude Code*
 
 Yang diunggah user adalah zip *repo*. Yang dipasang adalah zip *skill* yang ada di dalamnya.
 
-1. Ekstrak zip yang diunggah. Di dalamnya, di folder teratas, ada **`creative-aldi-3d-potongan.zip`**. Itu skill siap pasang; jangan diekstrak, diubah, atau dibuat ulang.
-2. Kirim `creative-aldi-3d-potongan.zip` itu ke user sebagai berkas yang bisa diunduh. Jangan hanya menyebut lokasinya.
+**ATURAN WAJIB: berkas yang dikirim ke user harus `creative-aldi-3d-potongan.zip`, berakhiran `.zip`.**
+
+- **JANGAN membuat berkas `.skill`.** Jangan mengganti akhiran `.zip` menjadi `.skill`.
+- **JANGAN mengemas ulang.** Zip skill-nya sudah jadi; tugasmu hanya mengambil dan mengirimnya apa adanya.
+- **JANGAN memakai alat pembuat, pengemas, atau pengusul skill** (misalnya `skill-creator`, `package_skill`, `propose_skills`).
+- Aturan ini tetap berlaku walaupun kebiasaan atau panduan umummu untuk skill adalah mengirim `.skill`. User sudah diberi petunjuk mengunggah berkas `.zip`, jadi berkas lain akan membingungkannya.
+
+Langkahnya:
+
+1. Ekstrak zip yang diunggah **satu kali saja**, lalu salin zip skill di dalamnya tanpa mengubah nama atau isinya:
+
+   ```bash
+   mkdir -p /tmp/repo && unzip -q "ZIP_YANG_DIUNGGAH" -d /tmp/repo
+   cp "$(find /tmp/repo -name 'creative-aldi-3d-potongan.zip' | head -1)" ./creative-aldi-3d-potongan.zip
+   ls -l ./creative-aldi-3d-potongan.zip
+   ```
+
+   Kalau user langsung mengunggah `creative-aldi-3d-potongan.zip` (di dalamnya ada `SKILL.md`), itu sudah zip skill-nya: kirim balik berkas yang sama.
+2. Kirim `creative-aldi-3d-potongan.zip` itu ke user sebagai berkas yang bisa diunduh. Jangan hanya menyebut lokasinya. Sebelum mengirim, pastikan namanya berakhiran `.zip`, bukan `.skill`.
 3. Beri arahan ini:
    1. Unduh **creative-aldi-3d-potongan.zip** yang barusan dikirim. Jangan diekstrak.
    2. Buka menu **Plugins** di sisi kiri.
