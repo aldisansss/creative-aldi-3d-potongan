@@ -27,9 +27,9 @@ Langkahnya:
 
    Kalau user langsung mengunggah `creative-aldi-3d-potongan.zip` (di dalamnya ada `SKILL.md`), itu sudah zip skill-nya: kirim balik berkas yang sama.
 2. Kirim `creative-aldi-3d-potongan.zip` itu ke user sebagai berkas yang bisa diunduh. Jangan hanya menyebut lokasinya. Sebelum mengirim, pastikan namanya berakhiran `.zip`, bukan `.skill`.
-3. Beri arahan ini:
+3. Beri arahan ini. **Link ke menu Plugins wajib ikut dikirim** sebagai link yang bisa diklik, jangan hanya menyebut nama menunya:
    1. Unduh **creative-aldi-3d-potongan.zip** yang barusan dikirim. Jangan diekstrak.
-   2. Buka menu **Plugins** di sisi kiri.
+   2. Buka menu Plugins lewat link ini: **[claude.ai/plugins](https://claude.ai/plugins)** (atau klik **Plugins** di sisi kiri).
    3. Klik **Add** / **Tambahkan**.
    4. Pilih **Upload skill** (di sebagian akun tulisannya **Upload plugin**; sama saja).
    5. Pilih berkas zip tadi, lalu simpan.
@@ -38,7 +38,7 @@ Langkahnya:
 
 Kamu tidak bisa melihat apakah user sudah memasangnya, jadi jangan bilang "sudah terpasang". Jangan langsung menjalankan skill dari zip di chat ini kecuali user memintanya.
 
-Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**. Di akun Team/Enterprise, admin bisa mematikan unggah skill.
+Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**, link-nya [claude.ai/customize/skills](https://claude.ai/customize/skills). Di akun Team/Enterprise, admin bisa mematikan unggah skill.
 
 ## B. Claude Code (komputer user)
 
