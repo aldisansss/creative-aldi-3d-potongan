@@ -1,0 +1,18 @@
+{
+ "judul": "Sumur Bor",
+ "fps": 30,
+ "lebar": 1080,
+ "tinggi": 1920,
+ "durasi": 83.3333,
+ "audio": null,
+ "audio_asli": null,
+ "jeda": [],
+ "ekor": 0,
+ "volume_sfx": 1,
+ "subtitle": {
+  "posisi": 0.656,
+  "ukuran": 82,
+  "kata": 3,
+  "huruf": 19
+ }
+}

@@ -1,0 +1,7 @@
+# Yang diunduh lewat "Download ZIP" cukup skill siap pasang, supaya ringan dan muat diunggah ke chat.
+/skills export-ignore
+/build_zip.py export-ignore
+/docs-assets export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+*.zip binary

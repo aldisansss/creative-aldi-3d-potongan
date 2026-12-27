@@ -1,0 +1,10 @@
+[
+ {"bunyi":"siang","t":0,"sampai":{"kata":"tapi","geser":-0.1},"keras":0.07},
+ {"bunyi":"pop","t":"bolong","keras":0.28},
+ {"bunyi":"hujan","t":{"kata":"tapi","geser":-0.1},"sampai":{"kata":"mobil","geser":-0.5},"keras":0.12,"masuk":0.4,"keluar":0.3},
+ {"bunyi":"air","t":{"kata":"masuk","geser":-0.3},"sampai":"begitu","keras":0.18},
+ {"bunyi":"pop","t":"lembek","nada":380,"keras":0.28},
+ {"bunyi":"mesin","t":{"kata":"mobil","geser":-0.45},"sampai":"ambles","nada":74,"kasar":0.6,"keras":0.14},
+ {"bunyi":"benturan","t":"ambles","keras":0.55},
+ {"bunyi":"runtuh","t":"ambles","d":0.9,"keras":0.3}
+]

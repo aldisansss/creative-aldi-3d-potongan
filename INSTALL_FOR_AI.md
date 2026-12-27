@@ -1,0 +1,47 @@
+# Panduan pemasangan untuk AI
+
+Dibaca bila user mengunggah zip repo ini (hasil **Code > Download ZIP** di GitHub), atau memberi link repo ini dan minta dipasangkan.
+
+Tentukan dulu tempatnya: di **chat Claude web/aplikasi**, atau di **Claude Code** pada komputer user (kamu punya akses ke `~/.claude`).
+
+## A. Chat Claude (web atau aplikasi)
+
+Yang diunggah user adalah zip *repo*. Yang dipasang adalah zip *skill* yang ada di dalamnya.
+
+1. Ekstrak zip yang diunggah. Di dalamnya, di folder teratas, ada **`creative-aldi-3d-potongan.zip`**. Itu skill siap pasang; jangan diekstrak, diubah, atau dibuat ulang.
+2. Kirim `creative-aldi-3d-potongan.zip` itu ke user sebagai berkas yang bisa diunduh. Jangan hanya menyebut lokasinya.
+3. Beri arahan ini:
+   1. Unduh **creative-aldi-3d-potongan.zip** yang barusan dikirim. Jangan diekstrak.
+   2. Buka menu **Plugins** di sisi kiri.
+   3. Klik **Add** / **Tambahkan**.
+   4. Pilih **Upload skill** (di sebagian akun tulisannya **Upload plugin**; sama saja).
+   5. Pilih berkas zip tadi, lalu simpan.
+   6. Buka chat baru, ketik **mulai bikin video potongan 3D**.
+4. Tanyakan satu kali soal efek suara, lihat bagian C.
+
+Kamu tidak bisa melihat apakah user sudah memasangnya, jadi jangan bilang "sudah terpasang". Jangan langsung menjalankan skill dari zip di chat ini kecuali user memintanya.
+
+Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**. Di akun Team/Enterprise, admin bisa mematikan unggah skill.
+
+## B. Claude Code (komputer user)
+
+1. Ekstrak zip repo ke folder sementara (atau `git clone`), lalu masuk ke foldernya.
+2. Cek dulu tanpa mengubah apa pun: `python install.py --rencana` (Windows bisa `py install.py --rencana`).
+3. Jelaskan rencananya ke user dan minta izin. Three.js sudah termasuk di skill, jadi Node.js tidak perlu. Yang dipasang bila belum ada: paket Python (PyPI), Chromium (Playwright), dan FFmpeg (winget/Homebrew/apt).
+4. Setelah setuju: `python install.py --ya`, tambah `--ffmpeg` bila FFmpeg belum ada. Skill beserta semua asetnya disalin ke `~/.claude/skills/creative-aldi-3d-potongan`.
+5. Pemasang menutup dengan uji render. Hanya bilang berhasil kalau barisnya `SIAP`. Kalau belum, ikuti `docs/MASALAH.md` di folder skill yang baru terpasang.
+6. Minta user membuka sesi baru, lalu mengetik **mulai bikin video potongan 3D**.
+7. Tanyakan satu kali soal efek suara, lihat bagian C.
+
+Pasang hanya dari sumber resmi di atas.
+
+## C. Opsional: efek suara lebih hidup lewat ElevenLabs
+
+Tanyakan singkat, misalnya: "Skill ini udah punya efek suara sendiri. Mau sekalian sambungin ElevenLabs biar suara air, mesin, sama tanahnya lebih hidup? Nggak wajib."
+
+Kalau mau, pilih salah satu:
+
+- **Konektor MCP** (web dan desktop): buka **claude.ai/customize/connectors**, cari **ElevenLabs**, klik **Connect**, masuk ke akun ElevenLabs, lalu buka chat baru.
+- **API key** (Claude Code): user memasang sendiri environment variable `ELEVENLABS_API_KEY`, lalu membuka ulang terminal. Jangan minta key ditempel di chat. Langkah per sistem ada di `docs/ELEVENLABS.md` di dalam folder skill.
+
+Pembuatan efek suara memakai kredit ElevenLabs user. Kalau tidak mau, lewati; semua fungsi tetap jalan. ElevenLabs di sini hanya untuk efek suara. Narasi tetap dibuat sendiri oleh user lalu diunggah bersama naskahnya, karena lebih stabil dan hemat.
