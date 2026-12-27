@@ -11,7 +11,7 @@ Skill Claude untuk membuat video Shorts animasi 3D "dunia terbelah": tanah, pipa
 1. Di halaman ini klik **Code > Download ZIP**.
 2. Kirim zip itu ke Claude, lalu tulis: **pasang skill ini**.
 
-**Kalau kamu di Claude web:** Claude akan memberikan berkas `creative-aldi-3d-potongan.zip`. Unduh, buka menu **[Plugins](https://claude.ai/plugins)**, klik **Add / Tambahkan**, pilih **Upload skill**, lalu unggah berkas itu. Selesai.
+**Kalau kamu di Claude web:** Claude akan memberikan berkas `creative-aldi-3d-potongan.zip`. Unduh, buka menu **Plugins**, klik **Add / Tambahkan**, pilih **Upload skill**, lalu unggah berkas itu. Selesai.
 
 Mau lebih cepat? Unduh langsung [creative-aldi-3d-potongan.zip](creative-aldi-3d-potongan.zip) dari repo ini, lalu unggah lewat menu yang sama.
 

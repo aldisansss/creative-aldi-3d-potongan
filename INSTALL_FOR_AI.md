@@ -27,18 +27,19 @@ Langkahnya:
 
    Kalau user langsung mengunggah `creative-aldi-3d-potongan.zip` (di dalamnya ada `SKILL.md`), itu sudah zip skill-nya: kirim balik berkas yang sama.
 2. Kirim `creative-aldi-3d-potongan.zip` itu ke user sebagai berkas yang bisa diunduh. Jangan hanya menyebut lokasinya. Sebelum mengirim, pastikan namanya berakhiran `.zip`, bukan `.skill`.
-3. Beri arahan ini. **Link ke menu Plugins wajib ikut dikirim** sebagai link yang bisa diklik, jangan hanya menyebut nama menunya:
+3. **Cari dulu link terbaru ke menu Plugins**, karena alamat dan nama menunya bisa berubah. Cari di web, utamakan halaman bantuan resmi Claude (support.claude.com) tentang cara mengunggah skill. Ambil link menu dan urutan kliknya dari sana. Jangan memakai link dari ingatan atau menebak. Kalau pencarian web tidak tersedia atau link-nya tidak ketemu, bilang terus terang dan cukup sebutkan nama menunya.
+4. Beri arahan ini. **Link hasil pencarian tadi wajib ikut dikirim** sebagai link yang bisa diklik. Kalau halaman bantuan menyebut langkah yang berbeda, ikuti halaman bantuan:
    1. Unduh **creative-aldi-3d-potongan.zip** yang barusan dikirim. Jangan diekstrak.
-   2. Buka menu Plugins lewat link ini: **[claude.ai/plugins](https://claude.ai/plugins)** (atau klik **Plugins** di sisi kiri).
+   2. Buka menu **Plugins** lewat link yang kamu temukan (atau klik **Plugins** di sisi kiri).
    3. Klik **Add** / **Tambahkan**.
    4. Pilih **Upload skill** (di sebagian akun tulisannya **Upload plugin**; sama saja).
    5. Pilih berkas zip tadi, lalu simpan.
    6. Buka chat baru, ketik **mulai bikin video potongan 3D**.
-4. Tanyakan satu kali soal efek suara, lihat bagian C.
+5. Tanyakan satu kali soal efek suara, lihat bagian C.
 
 Kamu tidak bisa melihat apakah user sudah memasangnya, jadi jangan bilang "sudah terpasang". Jangan langsung menjalankan skill dari zip di chat ini kecuali user memintanya.
 
-Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**, link-nya [claude.ai/customize/skills](https://claude.ai/customize/skills). Di akun Team/Enterprise, admin bisa mematikan unggah skill.
+Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**; cari link-nya dengan cara yang sama. Di akun Team/Enterprise, admin bisa mematikan unggah skill.
 
 ## B. Claude Code (komputer user)
 
