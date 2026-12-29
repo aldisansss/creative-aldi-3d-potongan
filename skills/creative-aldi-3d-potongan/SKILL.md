@@ -1,6 +1,6 @@
 ---
 name: creative-aldi-3d-potongan
-description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D "dunia terbelah" (tanah, rumah, pipa, dan benda dipotong sehingga isi dalamnya kelihatan) dengan pola "kalau kamu… tapi… jadi… selamat, kamu berhasil bikin…", murni dari kode Three.js, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin animasi potongan/cross-section, video "gimana caranya" atau "kenapa bisa begitu", cara kerja sumur, septic tank, toren, pondasi, jalan, bangunan, bertahan hidup, animasi 3D edukasi, atau mengetik "mulai" untuk video dunia terbelah, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
+description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D "dunia terbelah" (tanah, rumah, pipa, dan benda dipotong sehingga isi dalamnya kelihatan) dengan pola "kalau kamu… tapi… jadi… selamat, kamu berhasil bikin…", murni dari kode Three.js, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin animasi potongan/cross-section, video "gimana caranya bikin …", cara membuat atau cara kerja sumur, shower, septic tank, toren, pondasi, jalan, bangunan, bertahan hidup, animasi 3D edukasi, atau mengetik "mulai" untuk video dunia terbelah, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
 ---
 
 # Creative Aldi 3D Potongan
@@ -11,7 +11,7 @@ Membuat video 3D vertikal yang memperlihatkan isi dalam sesuatu, dari ide sampai
 
 | Berkas | Isi | Baca saat |
 |---|---|---|
-| `docs/IDE-NASKAH.md` | pola cerita, topik kuat, cek fakta, contoh naskah | sebelum memberi ide atau menulis naskah |
+| `docs/IDE-NASKAH.md` | aturan inti (membuat sesuatu), pola cerita, topik kuat, cek fakta, contoh naskah | sebelum memberi ide atau menulis naskah |
 | `docs/GAYA.md` | aturan gambar, warna, kamera, potongan, suara, daftar periksa | sebelum menyusun adegan |
 | `docs/API.md` | dunia, lapisan tanah, tokoh, benda, partikel, bunyi | sebelum menulis `scene.js` |
 | `examples/galeri.jpg` | tokoh, tanah, dan benda bawaan | lihat sebelum menyusun adegan |
@@ -32,9 +32,9 @@ Kalau user bilang "mulai" atau sejenisnya tanpa materi, tanyakan posisinya (paka
 
 Kalau dari pesannya sudah jelas, lewati pertanyaan ini dan masuk ke langkah yang cocok.
 
-**Belum punya ide.** Tanya singkat mau tema apa (rumah, air, jalan, bertahan hidup, bangunan, bebas), kecuali user sudah menyebutnya. Lalu beri **5 ide** sesuai `docs/IDE-NASKAH.md`. Sebut satu yang paling kamu sarankan dan alasannya. Tunggu user memilih.
+**Belum punya ide.** Tanya singkat mau tema apa (rumah, air, jalan, bertahan hidup, bangunan, bebas), kecuali user sudah menyebutnya. Lalu beri **5 ide** sesuai `docs/IDE-NASKAH.md`. Semua idenya tentang membuat sesuatu: dibuka hook, baru masalah, dan setiap masalah adalah alasan bendanya belum jadi. Sebut satu yang paling kamu sarankan dan alasannya. Tunggu user memilih.
 
-**Punya ide, belum punya naskah.** Cek dulu fakta kuncinya (cari di web bila bisa), lalu tulis naskahnya sesuai `docs/IDE-NASKAH.md`. Tampilkan di **writing block** (kartu teks yang bisa disalin); bila tidak ada, pakai blok kode. Jangan pakai kutipan `>`. Isi blok hanya naskah yang dibacakan, tanpa penanda waktu. Terima revisi sampai user cocok.
+**Punya ide, belum punya naskah.** Cek dulu fakta kuncinya (cari di web bila bisa), lalu tulis naskahnya sesuai `docs/IDE-NASKAH.md` dan lewati daftar periksanya sebelum dikirim. Tampilkan di **writing block** (kartu teks yang bisa disalin); bila tidak ada, pakai blok kode. Jangan pakai kutipan `>`. Isi blok hanya naskah yang dibacakan, tanpa penanda waktu. Terima revisi sampai user cocok.
 
 **Naskah sudah cocok.** Minta user membuat suaranya sendiri, lalu kirim ke chat:
 1. file suara (mp3/wav), misalnya dari situs ElevenLabs atau rekaman sendiri;
@@ -63,7 +63,7 @@ Baca `docs/GAYA.md`, lihat `examples/galeri.jpg` dan contoh frame. Susun tabel p
 Uji rancangannya:
 - Bagian dalam yang terbelah sudah kelihatan dalam 3 detik pertama.
 - Satu klausa, satu kejadian yang bisa dilihat. Kalau narator menyebut benda, bendanya muncul saat itu juga.
-- Tiap "tapi" terlihat sebagai kegagalan nyata: ambrol, kering, keruh, berasap.
+- Tiap "tapi" menunjukkan kenapa bendanya belum jadi, dan terlihat sebagai kegagalan nyata: ambrol, kering, keruh, berasap.
 - Semua kejadian menumpuk di dunia yang sama, jadi shot penutup memperlihatkan semua yang sudah dibangun.
 - Ceritanya masih terbaca kalau suaranya dimatikan.
 

@@ -21,7 +21,7 @@ Mau lebih cepat? Unduh langsung [creative-aldi-3d-potongan.zip](creative-aldi-3d
 
 Ketik **mulai bikin video potongan 3D**. Kamu akan ditanya sudah sampai mana:
 
-1. **Belum punya ide.** Kamu dapat 5 ide sesuai tema yang kamu mau: rumah, air, jalan, bangunan, bertahan hidup.
+1. **Belum punya ide.** Kamu dapat 5 ide membuat sesuatu, sesuai tema yang kamu mau: rumah, air, jalan, bangunan, bertahan hidup.
 2. **Udah punya ide.** Naskahnya dibuatkan, kamu tinggal revisi.
 3. **Udah punya naskah dan suara.** Kirim keduanya, videonya langsung dibuat.
 

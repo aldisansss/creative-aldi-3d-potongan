@@ -1,6 +1,6 @@
 # Contoh pendek: jalan berlubang (15 detik)
 
-Topik lain dengan mesin yang sama: lapisan aspal, kerikil, dan tanah, tanpa sumur. Semua waktu diikat ke kata, jadi ini kerangka yang paling mudah ditiru. Suaranya tidak disertakan dan waktunya perkiraan.
+Topik lain dengan mesin yang sama: lapisan aspal, kerikil, dan tanah, tanpa sumur. Semua waktu diikat ke kata, jadi ini kerangka kode yang paling mudah ditiru (pola ceritanya jangan; ikuti `docs/IDE-NASKAH.md`). Suaranya tidak disertakan dan waktunya perkiraan.
 
 ```bash
 P="python3 $SKILL/scripts/potong.py"
