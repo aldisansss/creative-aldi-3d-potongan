@@ -1,11 +1,11 @@
 ---
 name: creative-aldi-3d-potongan
-description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D bergaya "Kalau kamu…, kamu udah…. Tapi…, jadi…. Selamat! Kamu udah…", murni dari kode Three.js, dengan dunia 3D utuh (pantai, tsunami, banjir, sungai, kampung, kota, bangunan, orang) atau dunia terbelah yang memperlihatkan isi tanah, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin video animasi 3D, video "kenapa … bentuknya begitu", "gimana caranya bikin …", cara kerja atau cara membuat bangunan, jembatan, menara, tanggul, sumur, jalan, kapal, bertahan hidup, bencana, animasi potongan/cross-section, animasi 3D edukasi, atau mengetik "mulai" untuk video 3D, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
+description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D bergaya "Kalau kamu…, kamu udah…. Tapi…, jadi…. Selamat! Kamu udah…", murni dari kode Three.js (opsional Blender untuk tampilan sinematik realistis bila skill jalan di komputer user yang punya Blender), dengan dunia 3D utuh (pantai, tsunami, banjir, sungai, kampung, kota, bangunan, orang) atau dunia terbelah yang memperlihatkan isi tanah, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin video animasi 3D, video "kenapa … bentuknya begitu", "gimana caranya bikin …", cara kerja atau cara membuat bangunan, jembatan, menara, tanggul, sumur, jalan, kapal, bertahan hidup, bencana, animasi potongan/cross-section, animasi 3D edukasi, atau mengetik "mulai" untuk video 3D, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
 ---
 
 # Creative Aldi 3D Potongan
 
-Membuat video 3D vertikal tentang membuat sesuatu dari versi paling gampang sampai versi aslinya, dari ide sampai MP4. Bawaannya **dunia 3D utuh**; dunia terbelah dipakai kalau ceritanya memang ada di dalam tanah atau di dalam benda. Semua gambar dibuat dengan kode Three.js; tidak memakai generator gambar, video AI, atau model 3D dari luar. Bicara ke user dengan Bahasa Indonesia santai, kecuali user memakai bahasa lain.
+Membuat video 3D vertikal tentang membuat sesuatu dari versi paling gampang sampai versi aslinya, dari ide sampai MP4. Bawaannya **dunia 3D utuh**; dunia terbelah dipakai kalau ceritanya memang ada di dalam tanah atau di dalam benda. Semua gambar dibuat dengan kode Three.js; tidak memakai generator gambar, video AI, atau model 3D dari luar. Jalur Blender (`docs/BLENDER.md`) hanya tambahan opsional; bawaannya tetap Three.js. Bicara ke user dengan Bahasa Indonesia santai, kecuali user memakai bahasa lain.
 
 `SKILL` = folder berisi berkas ini. Semua perintah lewat satu pintu: `python3 "$SKILL/scripts/potong.py" <perintah>` (Windows: `python`).
 
@@ -21,6 +21,8 @@ Membuat video 3D vertikal tentang membuat sesuatu dari versi paling gampang samp
 | `examples/jalan-berlubang/`, `examples/sumur-bor/` | kode dunia terbelah: pendek 15 detik, dan lengkap 83 detik | hanya untuk video terbelah |
 | `docs/ELEVENLABS.md` | menyambungkan ElevenLabs untuk efek suara | hanya kalau user mau |
 | `docs/MASALAH.md` | software kurang, render lambat, gambar aneh | kalau ada yang gagal |
+| `docs/BLENDER.md` | jalur Blender opsional: kapan boleh, alur, gaya sinematik gelap-terang, jarak kamera, masalah render | hanya di komputer user yang punya Blender, dan user mau |
+| `examples/blender-kulkas/` | kode Blender 76 detik, 33 shot, dan 8 frame hasilnya | hanya untuk jalur Blender |
 
 ## 1. Pembuka
 
@@ -58,6 +60,8 @@ $P suara proyek/judul suara.mp3 --naskah naskah.txt                    # atau --
 Keluarannya daftar kalimat dengan detiknya. Kalau ada tanda `!`, suara dan naskah kemungkinan berbeda: tanyakan ke user apa yang diucapkan di detik itu, perbaiki `naskah.txt`, ulangi. Jangan menebak, karena subtitle dan semua waktu gambar ikut salah. Tambahan opsional: `$P jeda proyek/judul "kata" 0.4` memberi hening setelah satu kata; kabari user bila dipakai.
 
 ## 3. Rancang adegan
+
+**Mesin gambar.** Bawaannya Three.js. Kalau skill jalan di komputer user (bukan chat web) dan `python "$SKILL/blender/blender.py" cek` menemukan Blender, ikuti `docs/BLENDER.md`: pakai Blender hanya kalau user memintanya, atau tanyakan sekali dan pakai hanya kalau user setuju. Selain itu, lanjut dengan Three.js seperti di bawah.
 
 Baca `docs/GAYA.md`, tentukan **utuh atau terbelah**, lalu lihat galeri dan contoh frame-nya. Susun tabel pendek: detik, isi kalimat, tempat dan sudut kamera, apa yang bergerak. Kirim ringkasannya ke user sebagai kabar, lalu lanjut tanpa menunggu.
 

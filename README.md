@@ -61,6 +61,12 @@ Tanah berlapis yang bisa digali, rumah kampung, sumur, mesin bor, pipa, pompa, k
 
 Benda lain bisa kamu minta; Claude merakitnya dari kode.
 
+**Pilihan Blender (sinematik)**
+
+![Contoh Blender](skills/creative-aldi-3d-potongan/examples/blender-kulkas/frame/08-penutup-hasil-jadi.jpg)
+
+Bawaannya tetap Three.js. Kalau kamu memakai Claude Code dan komputermu punya [Blender](https://www.blender.org/download/), kamu bisa memilih Blender untuk tampilan yang lebih realistis: cahaya gelap-terang, kayu, logam, kaca, dan benda di dalam ruangan. Claude akan bertanya dulu sebelum memakainya. Render Blender jauh lebih lama (video 76 detik sekitar 2,5 jam dengan kartu grafis RTX 3060). Contohnya ada di `skills/creative-aldi-3d-potongan/examples/blender-kulkas/`.
+
 ## Efek suara lebih hidup (opsional)
 
 Efek suara bawaan sudah lengkap. Kalau mau yang lebih nyata, sambungkan ElevenLabs di [claude.ai/customize/connectors](https://claude.ai/customize/connectors), pakai API key di Claude Code, atau kirim berkas suaramu sendiri. Tidak wajib, dan narasi tetap dari suara yang kamu unggah.
@@ -70,7 +76,7 @@ Efek suara bawaan sudah lengkap. Kalau mau yang lebih nyata, sambungkan ElevenLa
 | | |
 |---|---|
 | `creative-aldi-3d-potongan.zip` | skill siap pasang |
-| `skills/creative-aldi-3d-potongan/` | sumber skill: engine, dunia, tokoh, benda, panduan, contoh frame, transisi, dan kode |
+| `skills/creative-aldi-3d-potongan/` | sumber skill: engine, dunia, tokoh, benda, panduan, contoh frame, transisi, dan kode; folder `blender/` untuk jalur Blender opsional |
 | `install.py` | pemasang untuk Claude Code |
 | `build_zip.py` | membuat ulang zip setelah isi skill diubah |
 

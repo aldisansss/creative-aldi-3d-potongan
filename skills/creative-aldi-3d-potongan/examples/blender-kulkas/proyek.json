@@ -1,0 +1,17 @@
+{
+ "judul": "bikin-kulkas",
+ "fps": 30,
+ "lebar": 1080,
+ "tinggi": 1920,
+ "durasi": 76.1333,
+ "audio": "suara.wav",
+ "jeda": [],
+ "ekor": 1.2,
+ "volume_sfx": 1,
+ "subtitle": {
+  "posisi": 0.656,
+  "ukuran": 82,
+  "kata": 3,
+  "huruf": 19
+ }
+}
