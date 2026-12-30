@@ -65,9 +65,14 @@ def siang(d=8., **k):                                    # angin pelan dan burun
         for j in range(r.integers(2, 5)): t = T(.09); f = r.uniform(2600, 3600); b = np.sin(2 * np.pi * (f * t + 5200 * t ** 2 * r.choice([-1, 1]))) * np.sin(np.pi * t / .09); i = int((a + j * .13) * SR); b = b[:max(0, len(y) - i)]; y[i:i + len(b)] += b * .5
         a += r.uniform(1.6, 3.4)
     return nrm(y)
+def ombak(d=4., nada=1., **k):                           # gemuruh ombak besar atau arus banjir; nada > 1 lebih berdesis, < 1 lebih dalam
+    L = []
+    for _ in (0, 1):
+        a = bp(nz(d), 32, 210 * nada); b = bp(nz(d), 300 * nada, 2600 * nada); g = np.interp(np.arange(len(a)) / SR, np.arange(0, d + .7, .35), rnd().uniform(.45, 1, len(np.arange(0, d + .7, .35)))); L.append(nrm(a) * .75 + nrm(b[:len(a)]) * .5 * g)
+    return nrm(np.stack(L, 1))
 def seret(d=1.5, nada=500, **k): t = T(d); return nrm(bp(nz(d), nada * .3, nada * 2) * (1 + .5 * np.sin(2 * np.pi * 7 * t)))
 
-ALAS = {f.__name__: f for f in (hujan, air, mesin, siang, seret)}
+ALAS = {f.__name__: f for f in (hujan, air, mesin, siang, ombak, seret)}
 BUNYI = {f.__name__: f for f in (debuk, butir, gali, pop, pop_naik, desir, lonceng, berhasil, runtuh, petir, surut, bip, letup, benturan, ketuk)}
 
 

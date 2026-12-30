@@ -1,23 +1,24 @@
 ---
 name: creative-aldi-3d-potongan
-description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D "dunia terbelah" (tanah, rumah, pipa, dan benda dipotong sehingga isi dalamnya kelihatan) dengan pola "kalau kamu… tapi… jadi… selamat, kamu berhasil bikin…", murni dari kode Three.js, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin animasi potongan/cross-section, video "gimana caranya bikin …", cara membuat atau cara kerja sumur, shower, septic tank, toren, pondasi, jalan, bangunan, bertahan hidup, animasi 3D edukasi, atau mengetik "mulai" untuk video dunia terbelah, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
+description: Bikin video Shorts/Reels/TikTok vertikal animasi 3D bergaya "Kalau kamu…, kamu udah…. Tapi…, jadi…. Selamat! Kamu udah…", murni dari kode Three.js, dengan dunia 3D utuh (pantai, tsunami, banjir, sungai, kampung, kota, bangunan, orang) atau dunia terbelah yang memperlihatkan isi tanah, sinkron dengan suara narasi per kata, lengkap subtitle dan efek suara, jadi MP4. Gunakan skill ini setiap kali user ingin video animasi 3D, video "kenapa … bentuknya begitu", "gimana caranya bikin …", cara kerja atau cara membuat bangunan, jembatan, menara, tanggul, sumur, jalan, kapal, bertahan hidup, bencana, animasi potongan/cross-section, animasi 3D edukasi, atau mengetik "mulai" untuk video 3D, meskipun nama skill tidak disebut. Skill ini juga membantu dari nol, yaitu mencari ide, menulis naskah, lalu membuat videonya setelah user mengirim suara.
 ---
 
 # Creative Aldi 3D Potongan
 
-Membuat video 3D vertikal yang memperlihatkan isi dalam sesuatu, dari ide sampai MP4. Semua gambar dibuat dengan kode Three.js; tidak memakai generator gambar, video AI, atau model 3D dari luar. Bicara ke user dengan Bahasa Indonesia santai, kecuali user memakai bahasa lain.
+Membuat video 3D vertikal tentang membuat sesuatu dari versi paling gampang sampai versi aslinya, dari ide sampai MP4. Bawaannya **dunia 3D utuh**; dunia terbelah dipakai kalau ceritanya memang ada di dalam tanah atau di dalam benda. Semua gambar dibuat dengan kode Three.js; tidak memakai generator gambar, video AI, atau model 3D dari luar. Bicara ke user dengan Bahasa Indonesia santai, kecuali user memakai bahasa lain.
 
 `SKILL` = folder berisi berkas ini. Semua perintah lewat satu pintu: `python3 "$SKILL/scripts/potong.py" <perintah>` (Windows: `python`).
 
 | Berkas | Isi | Baca saat |
 |---|---|---|
-| `docs/IDE-NASKAH.md` | aturan inti (membuat sesuatu), pola cerita, topik kuat, cek fakta, contoh naskah | sebelum memberi ide atau menulis naskah |
-| `docs/GAYA.md` | aturan gambar, warna, kamera, potongan, suara, daftar periksa | sebelum menyusun adegan |
-| `docs/API.md` | dunia, lapisan tanah, tokoh, benda, partikel, bunyi | sebelum menulis `scene.js` |
-| `examples/galeri.jpg` | tokoh, tanah, dan benda bawaan | lihat sebelum menyusun adegan |
-| `examples/frame/`, `examples/transisi/` | frame hasil jadi dan urutan tiap perpindahan (`BACA.md` di dalamnya) | sama |
-| `examples/sumur-bor/` | kode lengkap video 83 detik, 28 shot | saat butuh contoh lengkap |
-| `examples/jalan-berlubang/` | kode pendek 15 detik, waktu diikat ke kata | contoh awal yang paling enak ditiru |
+| `docs/IDE-NASKAH.md` | pola wajib "Kalau kamu …, kamu udah …", memilih topik, cek fakta, contoh naskah | sebelum memberi ide atau menulis naskah |
+| `docs/GAYA.md` | utuh atau terbelah, komposisi, warna, kamera, perpindahan, suara, daftar periksa | sebelum menyusun adegan |
+| `docs/API.md` | dunia utuh, air dan ombak, bangunan, dunia terbelah, tokoh, benda, partikel, bunyi | sebelum menulis `scene.js` |
+| `examples/galeri-alam.jpg`, `examples/galeri.jpg` | pemandangan, bangunan, dan orang untuk dunia utuh; tanah dan benda untuk dunia terbelah | lihat sebelum menyusun adegan |
+| `examples/utuh/` | frame dan perpindahan dari video 3D utuh yang sudah jadi (`BACA.md` di dalamnya) | sama |
+| `examples/menara-tsunami/` | kode 31 detik, 11 shot, dunia utuh, waktu diikat ke kata | **contoh pertama yang ditiru** |
+| `examples/frame/`, `examples/transisi/` | frame dan perpindahan dunia terbelah | hanya untuk video terbelah |
+| `examples/jalan-berlubang/`, `examples/sumur-bor/` | kode dunia terbelah: pendek 15 detik, dan lengkap 83 detik | hanya untuk video terbelah |
 | `docs/ELEVENLABS.md` | menyambungkan ElevenLabs untuk efek suara | hanya kalau user mau |
 | `docs/MASALAH.md` | software kurang, render lambat, gambar aneh | kalau ada yang gagal |
 
@@ -32,9 +33,9 @@ Kalau user bilang "mulai" atau sejenisnya tanpa materi, tanyakan posisinya (paka
 
 Kalau dari pesannya sudah jelas, lewati pertanyaan ini dan masuk ke langkah yang cocok.
 
-**Belum punya ide.** Tanya singkat mau tema apa (rumah, air, jalan, bertahan hidup, bangunan, bebas), kecuali user sudah menyebutnya. Lalu beri **5 ide** sesuai `docs/IDE-NASKAH.md`. Semua idenya tentang membuat sesuatu: dibuka hook, baru masalah, dan setiap masalah adalah alasan bendanya belum jadi. Sebut satu yang paling kamu sarankan dan alasannya. Tunggu user memilih.
+**Belum punya ide.** Langsung beri **5 ide** di chat sesuai `docs/IDE-NASKAH.md`, campuran beberapa tema, tanpa menanyakan tema dulu. Kalau user sudah menyebut tema, semua ide mengikuti tema itu. Setiap ide harus lolos kerangka "Kalau kamu …, kamu udah …. Tapi …, jadi …. Selamat! Kamu udah …". Sebut satu yang paling kamu sarankan dan alasannya. Tunggu user memilih.
 
-**Punya ide, belum punya naskah.** Cek dulu fakta kuncinya (cari di web bila bisa), lalu tulis naskahnya sesuai `docs/IDE-NASKAH.md` dan lewati daftar periksanya sebelum dikirim. Tampilkan di **writing block** (kartu teks yang bisa disalin); bila tidak ada, pakai blok kode. Jangan pakai kutipan `>`. Isi blok hanya naskah yang dibacakan, tanpa penanda waktu. Terima revisi sampai user cocok.
+**Punya ide, belum punya naskah.** Cek dulu fakta kuncinya (cari di web bila bisa), lalu tulis naskahnya dengan pola wajib di `docs/IDE-NASKAH.md` dan lewati daftar periksanya sebelum dikirim. Hook atau kalimat yang ditulis user dipakai persis, jangan diubah. Tampilkan di **writing block** (kartu teks yang bisa disalin); bila tidak ada, pakai blok kode. Jangan pakai kutipan `>`. Isi blok hanya naskah yang dibacakan, tanpa penanda waktu. Terima revisi sampai user cocok.
 
 **Naskah sudah cocok.** Minta user membuat suaranya sendiri, lalu kirim ke chat:
 1. file suara (mp3/wav), misalnya dari situs ElevenLabs atau rekaman sendiri;
@@ -50,7 +51,7 @@ Suara narasi selalu lewat unggahan, meskipun API atau konektor ElevenLabs terpas
 ```bash
 P="python3 $SKILL/scripts/potong.py"
 $P cek --uji                                                          # ada yang KURANG? lihat docs/MASALAH.md
-$P new proyek/judul
+$P new proyek/judul                                                    # dunia 3D utuh; tambah --potongan untuk dunia terbelah
 $P suara proyek/judul suara.mp3 --naskah naskah.txt                    # atau --transkrip kata.json (boleh keduanya)
 ```
 
@@ -58,20 +59,22 @@ Keluarannya daftar kalimat dengan detiknya. Kalau ada tanda `!`, suara dan naska
 
 ## 3. Rancang adegan
 
-Baca `docs/GAYA.md`, lihat `examples/galeri.jpg` dan contoh frame. Susun tabel pendek: detik, isi kalimat, apa yang bergerak, apa yang terbelah. Kirim ringkasannya ke user sebagai kabar, lalu lanjut tanpa menunggu.
+Baca `docs/GAYA.md`, tentukan **utuh atau terbelah**, lalu lihat galeri dan contoh frame-nya. Susun tabel pendek: detik, isi kalimat, tempat dan sudut kamera, apa yang bergerak. Kirim ringkasannya ke user sebagai kabar, lalu lanjut tanpa menunggu.
 
 Uji rancangannya:
-- Bagian dalam yang terbelah sudah kelihatan dalam 3 detik pertama.
+- Dalam 1 detik pertama sudah ada ancaman atau tindakan yang bergerak, bukan pemandangan kosong.
 - Satu klausa, satu kejadian yang bisa dilihat. Kalau narator menyebut benda, bendanya muncul saat itu juga.
-- Tiap "tapi" menunjukkan kenapa bendanya belum jadi, dan terlihat sebagai kegagalan nyata: ambrol, kering, keruh, berasap.
-- Semua kejadian menumpuk di dunia yang sama, jadi shot penutup memperlihatkan semua yang sudah dibangun.
+- Tiap "tapi" terlihat sebagai kegagalan nyata: patah, jebol, kebanjiran, macet, ambles, kering.
+- Tiap "jadi" memperlihatkan bendanya terakit atau berganti di tempat yang sama.
+- Dunia utuh: tanah dibelah hanya di shot yang membahas isi tanah.
+- Sudut kamera berganti: dari belakang tokoh, udara, dekat, dari dalam, sejajar orang berlari. Jangan semua dari depan.
 - Ceritanya masih terbaca kalau suaranya dimatikan.
 
-Benda yang belum ada dirakit sendiri dari `W.kotak`, `W.tabung`, `W.bola`, dan bahan bawaan (lihat API). Jangan memaksakan sumur dan rumah untuk semua topik.
+Benda yang belum ada dirakit sendiri dari `P.batang`, `W.kotak`, `W.tabung`, `W.bola`, dan bahan bawaan (lihat API). Menara dan panggung adalah contoh, bukan keharusan: jembatan, kapal, bunker, mercusuar, dan lainnya dirakit dengan cara yang sama. Jangan memaksakan benda bawaan untuk semua topik.
 
 ## 4. Tulis dan cek
 
-Tulis `scene.js` dan `sfx.json` di folder proyek. Ikat waktu ke kata dengan `E.at('kata')`, bukan angka tebakan. Lalu lihat gambar diam, minimal satu per shot, ditambah urutan tiap gerakan penting:
+Tulis `scene.js` dan `sfx.json` di folder proyek; untuk dunia utuh, mulai dari susunan `examples/menara-tsunami/scene.js` (daftar waktu shot `T`, daftar kamera, lalu isi tiap shot). Ikat waktu ke kata dengan `E.at('kata')`, bukan angka tebakan. Lalu lihat gambar diam, minimal satu per shot, ditambah urutan tiap gerakan penting:
 
 ```bash
 $P still proyek/judul 0.5,3.2,7,11.4,15       # -> cek/lembar.jpg
@@ -87,7 +90,7 @@ Buka gambarnya dan periksa daftar di akhir `docs/GAYA.md`. Perbaiki sampai bersi
 $P video proyek/judul --nama Judul
 ```
 
-Tanpa kartu grafis dan dengan 2 inti prosesor, satu frame butuh sekitar 0,7 sampai 1 detik. Jadi video 30 detik kira-kira 10 sampai 15 menit, video 80 detik 30 sampai 40 menit. Beri tahu user perkiraannya. Jalankan di latar belakang dan pantau jumlah frame di `cache/frame-*`; kalau terputus, jalankan perintah yang sama, frame yang sudah jadi tidak diulang.
+Tanpa kartu grafis dan dengan 2 inti prosesor, satu frame butuh sekitar 0,7 sampai 1 detik (terbelah) atau 1,3 sampai 1,7 detik (utuh). Jadi video 30 detik kira-kira 10 sampai 25 menit, video 80 detik 30 sampai 70 menit. Beri tahu user perkiraannya. Jalankan di latar belakang dan pantau jumlah frame di `cache/frame-*`; kalau terputus, jalankan perintah yang sama, frame yang sudah jadi tidak diulang.
 
 Setelah selesai, buka `hasil/..._cek.jpg`, lalu kirim MP4-nya. Di pesan penutup, bilang bahwa kamu tidak bisa mendengar: minta user mengecek apakah efek suaranya pas dan tidak menutupi narator.
 

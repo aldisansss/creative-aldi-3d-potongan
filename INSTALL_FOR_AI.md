@@ -34,7 +34,7 @@ Langkahnya:
    3. Klik **Add** / **Tambahkan**.
    4. Pilih **Upload skill** (di sebagian akun tulisannya **Upload plugin**; sama saja).
    5. Pilih berkas zip tadi, lalu simpan.
-   6. Buka chat baru, ketik **mulai bikin video potongan 3D**.
+   6. Buka chat baru, ketik **mulai bikin video 3D**.
 5. Tanyakan satu kali soal efek suara, lihat bagian C.
 
 Kamu tidak bisa melihat apakah user sudah memasangnya, jadi jangan bilang "sudah terpasang". Jangan langsung menjalankan skill dari zip di chat ini kecuali user memintanya.
@@ -48,14 +48,14 @@ Kalau menu Plugins tidak ada: akun lama memakai **Customize > Skills**; cari lin
 3. Jelaskan rencananya ke user dan minta izin. Three.js sudah termasuk di skill, jadi Node.js tidak perlu. Yang dipasang bila belum ada: paket Python (PyPI), Chromium (Playwright), dan FFmpeg (winget/Homebrew/apt).
 4. Setelah setuju: `python install.py --ya`, tambah `--ffmpeg` bila FFmpeg belum ada. Skill beserta semua asetnya disalin ke `~/.claude/skills/creative-aldi-3d-potongan`.
 5. Pemasang menutup dengan uji render. Hanya bilang berhasil kalau barisnya `SIAP`. Kalau belum, ikuti `docs/MASALAH.md` di folder skill yang baru terpasang.
-6. Minta user membuka sesi baru, lalu mengetik **mulai bikin video potongan 3D**.
+6. Minta user membuka sesi baru, lalu mengetik **mulai bikin video 3D**.
 7. Tanyakan satu kali soal efek suara, lihat bagian C.
 
 Pasang hanya dari sumber resmi di atas.
 
 ## C. Opsional: efek suara lebih hidup lewat ElevenLabs
 
-Tanyakan singkat, misalnya: "Skill ini udah punya efek suara sendiri. Mau sekalian sambungin ElevenLabs biar suara air, mesin, sama tanahnya lebih hidup? Nggak wajib."
+Tanyakan singkat, misalnya: "Skill ini udah punya efek suara sendiri. Mau sekalian sambungin ElevenLabs biar suara ombak, mesin, sama tanahnya lebih hidup? Nggak wajib."
 
 Kalau mau, pilih salah satu:
 

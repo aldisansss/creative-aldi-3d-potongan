@@ -1,4 +1,6 @@
-# Contoh perpindahan
+# Contoh perpindahan, dunia terbelah
+
+Untuk dunia utuh, lihat `../utuh/`.
 
 Tiap `.jpg` = 8 potongan berurutan; klip bergeraknya di `klip/` (tanpa suara). Angka kiri atas = detik sejak awal potongan.
 

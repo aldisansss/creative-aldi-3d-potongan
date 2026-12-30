@@ -1,4 +1,4 @@
-# Contoh: sumur bor (83 detik, 28 shot)
+# Contoh dunia terbelah: sumur bor (83 detik, 28 shot)
 
 `scene.js` dan `sfx.json` = kode videonya, `naskah.txt` = naskahnya, `kata_asli.json` = waktu tiap kata. Suaranya tidak disertakan. Angka detik di `scene.js` khusus untuk contoh ini; di video baru pakai `E.at('kata')` seperti di `../jalan-berlubang/`.
 

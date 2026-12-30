@@ -3,10 +3,10 @@
 
   sfx FOLDER "deskripsi" nama [--d 3]   opsional: buat efek suara lewat API ElevenLabs (ELEVENLABS_API_KEY)
   cek [--uji]                      periksa software; --uji = render percobaan
-  new FOLDER                       buat proyek baru
+  new FOLDER [--potongan]          buat proyek baru (dunia 3D utuh; --potongan = dunia terbelah)
   suara FOLDER AUDIO [--naskah f.txt] [--transkrip f.json] [--bahasa id]
   jeda FOLDER "kata" 0.7 [--ke 0]  tambah hening setelah kata itu (0 = hapus)
-  galeri [FOLDER]                  lembar contoh semua tokoh, tanah, dan benda
+  galeri [FOLDER]                  lembar contoh pemandangan, tokoh, tanah, dan benda
   still FOLDER 0.5,3,7.2           gambar diam di detik itu -> cek/lembar.jpg
   strip FOLDER 15.8 17.6 [--n 8]   potongan gerak antara dua detik -> cek/strip.jpg
   video FOLDER [--nama judul] [--draf]   render semua, campur suara, cek, jadi MP4 (-v1, -v2, ...); --draf = 540x960 12 fps untuk cek gerak
@@ -24,7 +24,7 @@ def c_new(a):
     if (p / "proyek.json").exists(): die("folder ini sudah berisi proyek")
     (p / "cache").mkdir(parents=True, exist_ok=True)
     wjson(p / "proyek.json", dict(judul=p.name, fps=30, lebar=1080, tinggi=1920, durasi=6, audio=None, jeda=[], ekor=1.2, volume_sfx=1, subtitle=dict(posisi=.656, ukuran=82, kata=3, huruf=19)), 1)
-    shutil.copyfile(SKILL / "templates" / "scene.js", p / "scene.js"); wjson(p / "sfx.json", [], 1); print("proyek siap:", p)
+    shutil.copyfile(SKILL / "templates" / ("scene-potongan.js" if getattr(a, "potongan", False) else "scene.js"), p / "scene.js"); wjson(p / "sfx.json", [], 1); print("proyek siap:", p)
 
 
 def c_suara(a):
@@ -49,8 +49,16 @@ def c_strip(a):
 
 
 def c_galeri(a):
-    import tempfile, render as r
-    q = Path(tempfile.mkdtemp()) / "galeri"; c_new(argparse.Namespace(folder=q)); shutil.copyfile(SKILL / "templates" / "galeri.js", q / "scene.js"); P = rjson(q / "proyek.json"); n = r.info(q)["adegan"]; P["durasi"] = len(n); wjson(q / "proyek.json", P); F = [i * 30 + 15 for i in range(len(n))]; r.frames(q, F, q / "cek"); o = Path(a.folder or ".").resolve(); o.mkdir(parents=True, exist_ok=True); r.lembar(q, F, q / "cek", o / "galeri.jpg", 6, 330, False); shutil.rmtree(q.parent, ignore_errors=True); print("->", o / "galeri.jpg")
+    """galeri.jpg = dunia terbelah, galeri-alam.jpg = dunia 3D utuh (pantai lalu darat)."""
+    import tempfile, cv2, numpy as np, render as r
+    o = Path(a.folder or ".").resolve(); o.mkdir(parents=True, exist_ok=True); t = Path(tempfile.mkdtemp())
+    for keluar, L in (("galeri.jpg", ["galeri"]), ("galeri-alam.jpg", ["galeri-pantai", "galeri-darat"])):
+        G = []
+        for nm in L:
+            q = t / nm; c_new(argparse.Namespace(folder=q)); shutil.copyfile(SKILL / "templates" / f"{nm}.js", q / "scene.js"); P = rjson(q / "proyek.json"); n = r.info(q)["adegan"]; P["durasi"] = len(n); wjson(q / "proyek.json", P); F = [i * 30 + 15 for i in range(len(n))]
+            r.frames(q, F, q / "cek"); r.lembar(q, F, q / "cek", q / "l.jpg", 6, 330, False); G.append(cv2.imdecode(np.fromfile(q / "l.jpg", np.uint8), 1))
+        cv2.imencode(".jpg", np.vstack(G), [1, 88])[1].tofile(o / keluar); print("->", o / keluar)
+    shutil.rmtree(t, ignore_errors=True)
 
 
 def c_sfx(a):
@@ -125,7 +133,7 @@ def c_cek(a):
 def main():
     q = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = q.add_subparsers(dest="p", required=True)
     x = s.add_parser("cek"); x.add_argument("--uji", action="store_true"); x.set_defaults(f=c_cek)
-    x = s.add_parser("new"); x.add_argument("folder"); x.set_defaults(f=c_new)
+    x = s.add_parser("new"); x.add_argument("folder"); x.add_argument("--potongan", action="store_true"); x.set_defaults(f=c_new)
     x = s.add_parser("suara"); x.add_argument("folder"); x.add_argument("audio"); x.add_argument("--naskah"); x.add_argument("--transkrip"); x.add_argument("--bahasa", default="id"); x.set_defaults(f=c_suara)
     x = s.add_parser("jeda"); x.add_argument("folder"); x.add_argument("kata"); x.add_argument("detik", type=float); x.add_argument("--ke", type=int, default=0); x.set_defaults(f=c_jeda)
     x = s.add_parser("galeri"); x.add_argument("folder", nargs="?"); x.set_defaults(f=c_galeri)

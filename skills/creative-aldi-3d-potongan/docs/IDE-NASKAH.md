@@ -1,15 +1,33 @@
 # Ide dan naskah
 
+## Pola wajib
+
+Semua naskah memakai kerangka ini, dan topik dipilih karena cocok dengan kerangka ini:
+
+```
+Kalau kamu …, kamu udah ….
+Tapi …, jadi ….
+Tapi …, jadi ….
+(ulangi sampai bendanya beneran jadi)
+Selamat! Kamu udah ….
+```
+
+| Bagian | Fungsi | Contoh |
+|---|---|---|
+| **Kalau kamu …, kamu udah …** | cara paling gampang, dan itu **sudah** dihitung punya bendanya | Kalau kamu rebahin batang pohon di atas sungai, kamu udah punya jembatan. |
+| **Tapi …** | satu alasan versi itu belum beres, bisa dilihat mata | Tapi begitu dilewatin gerobak, batangnya patah. |
+| **jadi …** | satu perubahan yang membereskannya, bendanya naik kelas | Jadi kamu ganti dua batang gede, atasnya kamu kasih papan. |
+| **Selamat! Kamu udah …** | bendanya disebut dengan nama aslinya | Selamat! Kamu udah bikin jembatan. |
+
+Kata-kata kerangkanya jangan diganti. Boleh diselipi kalimat pendek di antaranya ("Keluargamu gimana?", "Sekarang airnya bisa lewat."), asal urutannya tetap.
+
+Kenapa ini bikin orang betah: di kalimat pertama penonton sudah "punya" bendanya, lalu tiap "tapi" mengambilnya lagi. Mereka menunggu versi yang beneran.
+
 ## Aturan inti: videonya membuat sesuatu
 
-Setiap topik punya satu **tujuan**: benda yang jadi di akhir video ("bikin shower", "bikin sumur bor"). Urutannya selalu:
+Setiap topik punya satu **tujuan**: benda yang jadi di akhir video. Benda di hook, di rantai, dan di "Selamat!" adalah benda yang sama, dari versi paling sederhana sampai versi aslinya.
 
-1. **Hook.** Situasi "Kalau kamu …" dengan cara paling gampang, belum ada masalah.
-2. **Masalah.** Sesuatu yang membuat bendanya **belum jadi**.
-3. **Solusi.** Menambah atau mengganti satu bagian, jadi bendanya selangkah lebih dekat ke tujuan.
-4. Ulangi 2 dan 3 sampai bendanya jadi, lalu penutup.
-
-Uji setiap masalah dengan kalimat ini: **"Ini belum jadi [tujuan], karena …"**. Kalau kalimatnya tidak masuk akal, buang masalahnya, walaupun faktanya benar dan menarik.
+Uji setiap "tapi" dengan kalimat ini: **"Ini belum jadi [tujuan], karena …"**. Kalau kalimatnya tidak masuk akal, buang masalahnya, walaupun faktanya benar dan menarik.
 
 Contoh untuk tujuan **shower**:
 
@@ -17,79 +35,80 @@ Contoh untuk tujuan **shower**:
 |---|---|---|
 | airnya jatuh di satu titik | airnya belum nyebar ke badan | ya |
 | airnya kedinginan | belum bisa dipakai mandi dengan nyaman | ya |
-| suhunya susah dipas-pasin | air panas dan dinginnya belum nyatu | ya |
 | karet keran aus lalu netes | showernya sudah jadi, ini soal perawatan | tidak |
 | tagihan air naik | tidak ada hubungannya dengan membuat shower | tidak |
 
-Masalah juga harus muncul dari keadaan terakhir, bukan datang tiba-tiba. Kerusakan setelah jadi, perawatan, harga, dan sejarah bukan bagian rantai. Begitu bendanya jadi, langsung tutup; jangan menambah masalah baru.
+Masalah harus muncul dari solusi sebelumnya, bukan datang tiba-tiba. Solusi yang malah bikin masalah baru paling kuat ("biar kokoh kamu tembok, eh airnya malah ketahan"). Kerusakan setelah jadi, perawatan, harga, dan sejarah bukan bagian rantai.
 
-## Yang membuat orang menonton sampai habis
+Setelah bendanya jadi, **boleh** satu sampai tiga kalimat bukti nyata ("Menara kayak gini beneran ada di …") atau syarat aman, lalu langsung tutup. Jangan menambah "tapi" baru.
 
-1. **Kata pertama "Kalau", tokohnya "kamu".** Penonton langsung ada di dalam situasi, bukan mendengar pelajaran.
-2. **Bendanya hampir jadi, tapi belum.** "Tapi" lalu "jadi", berulang 3 sampai 6 kali. Setiap "tapi" adalah alasan bendanya belum jadi, setiap "jadi" menambah satu bagiannya.
-3. **Isi dalam yang biasanya tidak kelihatan.** Tanah, pipa, tembok, tangki dibelah. Penasaran terjawab lewat gambar.
-4. **Detail lokal yang akrab.** Toren, comberan, gas melon, genteng, jemuran, sumur, warung.
-5. **Terasa berhasil membuat sesuatu.** Penutup merayakan: "Selamat! Kamu berhasil bikin …", lalu pertanyaan ringan untuk komentar.
+## Memilih topik
 
-Topik rumah, bangunan, air, dan bertahan hidup biasanya lebih kuat daripada tubuh dan kesehatan. Struktur ini tidak menjamin viral. Jangan menjanjikan jumlah penonton.
+Topik lolos kalau tiga hal ini bisa diisi:
+
+1. **Hook-nya jalan**: "Kalau kamu [satu tindakan gampang], kamu udah punya [benda]". Kalau versi gampangnya tidak ada, ganti topik.
+2. **Ada 3 sampai 6 "tapi" yang bisa dilihat**: patah, kebanjiran, ambles, macet, kepanasan, kebakar. Bukan "kurang efisien".
+3. **Benda aslinya ada di dunia nyata**, dan bentuk anehnya jadi terjawab di tengah jalan.
+
+Sumber topik terkuat: benda besar yang sering dilihat orang tapi bentuknya bikin heran, bangunan, air, jalan, bertahan hidup, bencana. Tubuh dan kesehatan biasanya lebih lemah.
+
+Judul boleh berupa pertanyaan tentang keanehan itu ("Kenapa gedung pinggir pantai lantai bawahnya kosong?"), sementara isinya tetap proses membuat dari nol. Jawabannya muncul sebagai salah satu "jadi". Kalau user membawa topik "kenapa …", cari benda yang dibuat, lalu susun rantainya ke situ.
+
+Hook yang bisa dipakai sebagai patokan:
+
+- Kalau kamu iket beberapa batang bambu, kamu udah punya perahu.
+- Kalau kamu gali lubang di tanah, kamu udah punya bunker.
+- Kalau kamu numpuk tanah di pinggir sungai, kamu udah punya tanggul.
+- Kalau kamu gantung ember bolong, kamu udah punya shower.
+- Kalau kamu nyalain api di atas menara, kamu udah punya mercusuar.
+- Kalau kamu naruh kendi basah di tempat teduh, kamu udah punya kulkas.
 
 ## Memberi 5 ide
 
-Semua ide harus tentang **membuat sesuatu**. Beri lima ide yang berbeda jenis, bukan lima variasi satu benda. Bahan: shower, sumur, septic tank, toren, pondasi, tanggul, jalan, jembatan, terowongan, kolam, rumah kayu, dapur tanah, kulkas tanpa listrik, bunker, saringan air, atap anti bocor, pulau buatan, kapal, tambang.
+Lima ide yang berbeda jenis, bukan lima variasi satu benda. Langsung tulis di chat. Format tiap ide:
 
-Kalau user membawa topik "kenapa …" (misalnya "kenapa keran bisa netes"), ubah dulu menjadi tujuan membuat ("gimana caranya bikin keran"), beri tahu user, lalu susun rantainya ke tujuan itu.
+**Judul** ("Kenapa …?" atau "Gimana caranya bikin …?")
+Hook: "Kalau kamu …, kamu udah …"
+Rantai: tapi … → jadi … → tapi … → jadi … → jadi beneran
+Gambar utama: kejadian paling dramatis, dan tempatnya (pantai, sungai, kampung, kota, bawah tanah)
+Penutup: "Selamat! Kamu udah …"
 
-Format tiap ide:
-
-**Judul** ("Gimana caranya bikin …?")
-Tujuan: benda yang jadi di akhir
-Hook: "Kalau …"
-Rantai: masalah yang bikin belum jadi → bagian yang ditambah → masalah berikutnya → … → jadi
-Gambar utama: apa yang terbelah dan apa yang bergerak
-Penutup: "Selamat! Kamu berhasil bikin …" (bendanya sama dengan tujuan)
-
-Uji semua masalahnya dengan aturan inti sebelum idenya dikirim.
+Sebut satu yang paling disarankan dan alasannya. Struktur ini tidak menjamin viral, jadi jangan menjanjikan jumlah penonton.
 
 Ide, tokoh, dan naskah harus orisinal. Jangan menyalin naskah, tokoh, logo, atau nama kanal lain.
 
 ## Cek fakta
 
-Penonton bisa meniru yang mereka lihat. Sebelum menulis, cari sumber untuk angka, jarak aman, bahan, dan urutan kerjanya. Pakai yang benar walau kurang dramatis. Jangan membuat langkah yang berbahaya terlihat mudah: listrik, gas, bahan peledak, galian dalam, obat. Untuk hal seperti itu, ceritakan cara kerjanya, bukan ajakan mencoba, dan sebut syarat amannya di naskah ("tetap kamu cek dulu, terus kamu rebus").
+Penonton bisa meniru yang mereka lihat. Sebelum menulis, cari sumber untuk angka, ukuran, jarak aman, bahan, dan urutan kerjanya. Pakai yang benar walau kurang dramatis. Jangan membuat langkah yang berbahaya terlihat mudah: listrik, gas, bahan peledak, galian dalam, obat. Untuk hal seperti itu, ceritakan cara kerjanya, bukan ajakan mencoba, dan sebut syarat amannya di naskah.
 
 ## Menulis naskah
 
-Tulis dulu tujuannya dan daftar "belum jadi, karena …", baru kalimatnya. Daftar ini untukmu sendiri, tidak ikut di naskah.
+Tulis dulu tujuannya dan daftar "belum jadi, karena …", baru kalimatnya. Daftar ini untukmu sendiri, tidak ikut di naskah. Kalau user sudah memberi hook atau kalimat, pakai persis seperti yang ia tulis.
 
-Panjang 40 sampai 80 detik, kira-kira 95 sampai 190 kata.
+Panjang 40 sampai 85 detik, kira-kira 95 sampai 210 kata.
 
 | Bagian | Isi |
 |---|---|
-| 0-5 dtk | "Kalau …, kamu tinggal …": situasi dan solusi paling gampang |
-| 5-12 dtk | berhasil sebentar, lalu "tapi" pertama: alasan pertama bendanya belum jadi |
-| 12-65% | rantai: jadi (tambah satu bagian) → tapi (masih belum jadi) → jadi. Tiap solusi satu sampai dua kalimat |
-| 65-80% | penghalang terakhir yang paling besar; solusinya membuat bendanya jadi |
-| 80-95% | hasilnya jalan. Kalau ada syarat aman (cek suhunya, rebus airnya), sebut satu kalimat, bukan masalah baru |
-| akhir | "Selamat! Kamu berhasil bikin …" + ajakan ke video berikutnya ("Habis ini kita bikin apa lagi?"). Jangan menanyakan kerusakan atau masalah lain |
+| 0-6 dtk | "Kalau kamu …, kamu udah …", lalu "tapi" pertama secepatnya |
+| 6-65% | rantai tapi → jadi. Tiap langkah satu sampai tiga kalimat pendek |
+| 65-85% | penghalang terbesar, lalu solusi yang membuat bendanya jadi. Boleh ditambah bukti nyata atau syarat aman |
+| akhir | "Selamat! Kamu udah …" + ajakan ringan ("Habis ini mau kita bikin apa?") |
 
-Gaya bahasa: santai, "kamu", "bikin", "udah", "enggak", "biar". Satu kalimat, satu gambar. Pilih kata kerja yang bisa dilihat: gali, tuang, ambrol, merembes, nyelip, didorong. Hindari istilah teknis; kalau terpaksa, langsung perlihatkan ("lapisan lempung yang rapat"). Jangan membuka dengan "tahukah kamu", salam, atau perkenalan.
+Gaya bahasa: santai, "kamu", "bikin", "udah", "enggak", "biar", "gede". Satu kalimat, satu gambar. Pilih kata kerja yang bisa dilihat: manjat, nabrak, patah, jebol, nancep, numpang lewat. Hindari istilah teknis; kalau terpaksa, langsung perlihatkan. Jangan membuka dengan "tahukah kamu", salam, atau perkenalan.
 
 ## Contoh
 
 ```
-Kalau rumah kamu belum ada air, kamu tinggal gali tanah di belakang rumah. Baru beberapa meter, airnya udah keluar. Kamu udah punya sumur.
-
-Tapi begitu hujan, airnya jadi keruh. Soalnya air dari atas, bekas cucian, sampai comberan, semuanya ngeresep ke situ. Pas kemarau, sumurnya malah kering.
-
-Jadi, kamu bor lebih dalam. Nembus tanah, nembus lapisan lempung yang rapat, sampai ketemu pasir yang penuh air.
+Kalau kamu bikin panggung kayu di pinggir pantai, kamu udah punya tempat ngungsi dari tsunami. Tapi ombaknya bawa perahu. Sekali nabrak, tiangnya patah. Jadi tiangnya kamu ganti pakai beton. Tapi lantai bawahnya kamu tembok. Airnya numpuk di depan, temboknya jebol. Jadi lantai bawahnya kamu kosongin, airnya tinggal numpang lewat. Tapi orang sekampung rebutan naik tangga. Jadi kamu bikin jalan landai sampai atap. Selamat! Kamu udah bikin menara tsunami.
 ```
 
-Naskah lengkap, kode, dan bunyinya ada di `examples/sumur-bor/`. `examples/jalan-berlubang/` hanya contoh kode; jangan tiru pola ceritanya.
+Kodenya ada di `examples/menara-tsunami/`. `examples/sumur-bor/` contoh naskah panjang untuk dunia terbelah; `examples/jalan-berlubang/` hanya contoh kode, jangan tiru ceritanya.
 
 ## Periksa sebelum dikirim ke user
 
-1. Tujuannya satu benda, dan benda itu yang disebut di "Selamat!".
-2. Dibuka dengan hook, masalah baru muncul sesudahnya.
-3. Setiap "tapi" lolos uji "ini belum jadi …, karena …".
+1. Kalimat pertama berbentuk "Kalau kamu …, kamu udah …", dan langsung kebayang sekali dengar.
+2. Kalimat terakhir sebelum ajakan berbentuk "Selamat! Kamu udah …", bendanya sama dengan yang di hook.
+3. Setiap "tapi" lolos uji "ini belum jadi …, karena …" dan bisa digambar sebagai kejadian.
 4. Setiap "jadi" menambah atau mengganti satu bagian bendanya.
-5. Setelah bendanya jadi, tidak ada masalah baru lagi.
-6. Hook langsung kebayang sekali dengar, tidak bertumpuk keterangan.
+5. Setelah bendanya jadi, tidak ada "tapi" lagi.
+6. Angka dan nama tempat sudah dicek sumbernya.

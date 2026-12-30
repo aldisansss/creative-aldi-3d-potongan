@@ -22,6 +22,11 @@ Pasang hanya dari sumber resmi: PyPI, Playwright, dan pengelola paket sistem. `p
 - **Air keruh jadi ungu**: pakai `.keruh(u)`, jangan mengubah `color` saja.
 - **`shader/console` muncul**: GLSL di `W.prosedural` salah. Angka harus pakai titik (`2.`, bukan `2`).
 
+- **Dunia utuh: tokoh melayang atau tenggelam di pantai**: tanahnya menurun mulai `z=9`. Pakai `P.tanahY(z)` untuk tinggi kakinya.
+- **Dunia utuh: layar tertutup air**: kamera lebih rendah dari ombak. Naikkan `y` kamera di atas `banjir + puncak`, atau majukan waktu `depan`.
+- **Dunia utuh: daun atau tiang menutupi kejadian**: geser kamera, atau sembunyikan benda itu di shot tersebut.
+- **Dunia utuh: gelap di bawah atap**: naikkan `W.scene.environmentIntensity` di shot itu.
+
 ## Suara
 
 - **Efek menutupi narator**: turunkan `volume_sfx` di `proyek.json`.
@@ -32,3 +37,4 @@ Pasang hanya dari sumber resmi: PyPI, Playwright, dan pengelola paket sistem. `p
 - `still` dan `strip` dulu, lalu `video --draf`, ukuran penuh paling akhir. `video` melanjutkan dari frame terakhir kalau terputus.
 - Di Windows dan Mac, kartu grafis dicoba otomatis; kalau gagal, kembali ke prosesor. `cek` menampilkan yang terpakai. Paksa mati dengan `POTONG_GPU=0`, paksa nyala di Linux dengan `POTONG_GPU=1`.
 - Memori penuh: `video --proses 1`.
+- Dunia utuh berat di bukit dan rumput. Untuk shot dalam ruangan, sembunyikan pemandangan lewat `induk`-nya.

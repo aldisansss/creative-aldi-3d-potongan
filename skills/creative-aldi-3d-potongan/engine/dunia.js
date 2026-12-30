@@ -45,12 +45,12 @@ export function buat(E,o={}){
  const uG={value:0},skyM=new THREE.ShaderMaterial({side:2,depthWrite:false,fog:false,uniforms:{uT:G.uT,uG},vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
  fragmentShader:NOISE+`varying vec3 d;uniform float uT,uG;void main(){vec3 v=normalize(d);float h=clamp(v.y,0.,1.);vec3 c=mix(vec3(.60,.80,.95),vec3(.10,.33,.74),pow(h,.55));
  vec2 q=v.xz/(v.y+.22);float n=fbm(vec3(q*1.7+vec2(uT*.008,0.),2.)),m=smoothstep(.50,.72,n);float s=fbm(vec3(q*1.7+vec2(.10,.08),2.));
- c=mix(c,mix(vec3(.72,.78,.86),vec3(1.),smoothstep(.75,.45,s)),m*smoothstep(.0,.10,v.y));c=mix(c,mix(vec3(.36,.41,.46),vec3(.62,.67,.71),fbm(vec3(q*1.1,uT*.05)))*.8,uG*.9);if(v.y<0.)c=vec3(.30,.27,.2);gl_FragColor=vec4(c,1.);
+ c=mix(c,mix(vec3(.72,.78,.86),vec3(1.),smoothstep(.75,.45,s)),m*smoothstep(.0,.10,v.y));c=mix(c,mix(vec3(.36,.41,.46),vec3(.62,.67,.71),fbm(vec3(q*1.1,uT*.05)))*.8,uG*.9);if(v.y<0.)c=${o.jauh?'mix(vec3(.55,.76,.92),vec3(.30,.27,.2),smoothstep(-.03,-.2,v.y))':'vec3(.30,.27,.2)'};gl_FragColor=vec4(c,1.);
  #include <colorspace_fragment>
  }`});
- const sky=new THREE.Mesh(bola(90,48,32),skyM);scene.add(sky);scene.fog=new THREE.Fog(0xbfdcf2,22,70);
+ const sky=new THREE.Mesh(bola(o.jauh||90,48,32),skyM);scene.add(sky);scene.fog=o.jauh?new THREE.Fog(0xbfdcf2,o.jauh*.22,o.jauh*.98):new THREE.Fog(0xbfdcf2,22,70);W.langit=sky;
  {const e=new THREE.Scene();e.add(new THREE.Mesh(bola(20,32,16),skyM));scene.environment=new THREE.PMREMGenerator(ren).fromScene(e,.02).texture;scene.environmentIntensity=.55}
- const sun=new THREE.DirectionalLight(0xffeccb,3.3);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{near:1,far:40});sun.shadow.bias=-.0004;sun.shadow.normalBias=.025;sun.shadow.radius=3;scene.add(sun,sun.target);
+ const sun=new THREE.DirectionalLight(0xffeccb,3.3);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{near:1,far:40});sun.shadow.bias=-.0004;sun.shadow.normalBias=.025;sun.shadow.radius=3;scene.add(sun,sun.target);W.matahari=sun;
  const hemi=new THREE.HemisphereLight(0xbfdcff,0x8a6a45,.55);scene.add(hemi);
  W.cuaca=(mendung=0,panas=0)=>{uG.value=mendung;sun.intensity=3.3*(1-.72*mendung)+panas;sun.color.setHex(0xffeccb).lerp(C.setHex(0xffc27a),panas*.6);hemi.intensity=.55+mendung*.35;scene.fog.color.setHex(0xbfdcf2).lerp(C.setHex(0x8b98a3),mendung)};
  W._ikut=(cam,tx,ty)=>{sky.position.copy(cam.position);const w=Math.max(1,(cam.position.z-6)/9);Object.assign(sun.shadow.camera,{left:-6*w,right:6*w,top:6*w,bottom:-6*w});sun.shadow.camera.updateProjectionMatrix();sun.target.position.set(tx,Math.min(.3,ty),-1);sun.position.set(tx-7,Math.min(.3,ty)+10,8)};
@@ -64,14 +64,14 @@ export function buat(E,o={}){
   k+=`q=smoothstep(${a}+.05,${a}-.05,y)*smoothstep(${(bawah-.04).toFixed(3)},${(bawah+.04).toFixed(3)},y);c=mix(c,mix(vec3(.02,.17,.42),vec3(.17,.10,.04),${m})*(.7+f*.6)+mix(vec3(.25,.6,.85),vec3(.3,.2,.1),${m})*ca*.36,q*${kt});bs=max(bs,q);`});
  k+=`gRough=mix(1.,.28,bs);${o.rumput===false?'':`if(p.y>-.004${jl?`&&p.z<${(-jl).toFixed(3)}`:''}){float g=fbm(vec3(p.x*.9,1.,p.z*.9));c=mix(vec3(.10,.17,.035),vec3(.30,.22,.10),clamp(smoothstep(.52,.68,g)+uKering*.8,0.,1.))*(.6+f*.8);}`}`;
  const soil=W.bahanTanah=P({color:0xffffff,roughness:1},k,.035,9,U),soil2=P({color:0xffffff,roughness:1,side:2},k+' ',.035,9,U);W.bahanTanah2=soil2;
- {const T=.6,urut=[...lub].sort((a,b)=>a.x-b.x);let x=-20;const bx=(a,b,t,l,z0=0,z1=-T)=>b-a>.001&&t-l>.001&&add(kotak(b-a,t-l,z0-z1),soil,(a+b)/2,(t+l)/2,(z0+z1)/2);
+ if(!o.polos){const T=.6,urut=[...lub].sort((a,b)=>a.x-b.x);let x=-20;const bx=(a,b,t,l,z0=0,z1=-T)=>b-a>.001&&t-l>.001&&add(kotak(b-a,t-l,z0-z1),soil,(a+b)/2,(t+l)/2,(z0+z1)/2);
   for(const h of urut){const a=h.x-h.lebar/2,b=h.x+h.lebar/2;bx(x,a,0,dasar);bx(a,b,h.dalam,dasar);if(h.atas<0)bx(a,b,0,h.atas);x=b}bx(x,28,0,dasar);bx(-20,28,0,dasar,-T,-34)}
  for(const h of lub){const r=W.lubang[h.id]={...h};if(h.bulat){const s=W.setengah(h.lebar/2-.01,soil2);s.position.set(h.x,h.atas,h.z||0);s.scale.y=h.atas-h.dalam;scene.add(s);r.dinding=s}
   if(h.tutup!==false){const g=kotak(h.lebar,1,.6);g.translate(0,-.5,0);const p=add(g,soil,h.x,0,-.3);r.isi=y=>{p.visible=y>h.dalam+.02;p.position.y=y;p.scale.y=Math.max(.001,y-h.dalam);if(r.dinding)r.dinding.visible=y<-.02};r.isi(0)}else r.isi=()=>{}}
  const hindar=W.hindar=(x,lbh=.12)=>{for(const h of lub){const d=h.lebar/2+lbh;if(Math.abs(x-h.x)<d)return h.x+(x<h.x?-1:1)*(d+Math.abs(x-h.x)*.4)}return x};
  const bt=rng(11),ba=[];L.forEach((l,i)=>{const at=i?L[i-1].sampai:0,b=l.batu;if(!b)return;const n=Math.min(1600,Math.round(b[0]*(at-Math.max(l.sampai,-10))*3));for(let j=0;j<n;j++){const s=bt.a(b[1],b[2]);ba.push({p:[hindar(bt.a(-7,11)),bt.a(Math.max(l.sampai,-10)+s,at-s-.08),-s*.35],r:[bt.a(0,6),bt.a(0,6),bt.a(0,6)],s:[s*bt.a(1,1.5),s*bt.a(.7,1),s*.8],c:[.08,bt.a(.03,.16),bt.a(.3,.62)]})}});
- if(ba.length)W.banyak(new THREE.IcosahedronGeometry(1,1),std(0xffffff,.9),ba.length,i=>ba[i]);
- const kebun=o.rumput!==false,gd=o.gundul||[];
+ if(ba.length&&!o.polos)W.banyak(new THREE.IcosahedronGeometry(1,1),std(0xffffff,.9),ba.length,i=>ba[i]);
+ const kebun=o.rumput!==false&&!o.polos,gd=o.gundul||[];
  if(kebun)if(!jl){const r=rng(5);for(let i=0;i<16;i++){const pts=[];let a=hindar(r.a(-4,8),.3),b=-.02;for(let j=0;j<6;j++){pts.push(new THREE.Vector3(a,b,.005));a+=r.a(-.1,.1);b-=r.a(.06,.15)}add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),16,.011,5),std(0x9b7a50,1))}
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute([-.016,0,0,.016,0,0,-.011,.5,.05,.011,.5,.05,0,1,.2],3));g.setIndex([0,1,2,2,1,3,2,3,4]);g.computeVertexNormals();
   const m=P({color:0xffffff,roughness:.85,side:2},`c=mix(c,vec3(.50,.37,.13)*(.7+.5*h31(floor(p*9.))),uKering);`,.0001,1),r2=rng(9);
